@@ -95,8 +95,7 @@ pr_clean = (principles_section
 
 QUOTE = ('<section class="quote" aria-label="Words I live by">\n  <div class="container">\n'
          '    <span class="label-mono reveal">Words I live by</span>\n'
-         '    <blockquote class="reveal d1">"Steady, consistent hard work and discipline make your success. '
-         '<em>Don&#39;t be afraid of anything, I am there.</em>"</blockquote>\n'
+         '    <blockquote class="reveal d1">".</em>"</blockquote>\n'
          '    <cite class="reveal d2">— My father</cite>\n  </div>\n</section>')
 
 pages = {}

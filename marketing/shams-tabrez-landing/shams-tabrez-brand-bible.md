@@ -35,7 +35,7 @@ This is a personal landing page: an about-me hub he will host online. Content pi
 - Bio paragraphs ≤ 3 sentences each; scannable.
 - Section labels: mono uppercase micro-labels (ABOUT / JOURNEY / THE DEPARTMENT / PRINCIPLES / CONTACT).
 - CTA pattern: "Connect on LinkedIn", "Write to me".
-- Quote band: his father's words — "Steady, consistent hard work and discipline make your success. Don't be afraid of anything, I am there." *(Included with his knowledge; he may remove it.)*
+- Quote band: his father's words — "" *(Included with his knowledge; he may remove it.)*
 
 ## 5. Visual Style (authored tokens — see shams-tabrez-design-system.css)
 
